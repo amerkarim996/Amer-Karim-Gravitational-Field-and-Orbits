@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-gravitational-field-and-orbits",
+  "version": "1.0.0",
+  "description": "Gravitational field strength, orbital speed and period, the geostationary orbit, escape velocity and potential - an Arabic physics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "gravitation", "orbits", "escape velocity", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
