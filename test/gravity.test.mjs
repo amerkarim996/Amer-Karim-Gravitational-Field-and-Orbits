@@ -94,7 +94,7 @@ test('the three bodies are listed with their Arabic names', () => {
 
 test('the constants are the defined ones', () => {
   assert.equal(G.G, 6.6743e-11);
-  assert.ok(near(G.body('earth').gm, 3.98617e14, 1e10));
+  assert.ok(near(G.body('earth').gm, 3.98603e14, 1e9));
 });
 
 test('the library works in a bare context with no module object', () => {
